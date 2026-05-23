@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Vedang 👋
 
-<!--
-**vedang-14/vedang-14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Diploma student interested in:
+- Cybersecurity
+- Backend Development
+- Frontend Development
+- System Design
 
-Here are some ideas to get you started:
+🚀 Current Projects
+- Mail Platform
+- Tamper-Evident Logging System
+- Controlled Execution Sandbox
+- SMTP Server Creation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 Tech Stack
+- JavaScript
+- TypeScript
+- Python
+- Java
+- HTML
+- CSS
+- C++
+- MySQL
+- DataBase Connection
+- React
+- Next.js
+- Node.js
+- Supabase
+- Git & GitHub
+
+📫 Contact
+- LinkedIn
+- Email
